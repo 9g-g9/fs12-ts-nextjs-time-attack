@@ -1,0 +1,25 @@
+{
+  "todos": [
+    {
+      "id": "1",
+      "title": "hello",
+      "done": false
+    },
+    {
+      "id": "2",
+      "title": "hello",
+      "done": false
+    },
+    {
+      "title": "리액트 공부하기",
+      "done": false,
+      "id": "Zwh7FUiJAwI"
+    },
+    {
+      "id": "ZD0rvS6t9wM",
+      "title": "test",
+      "done": false
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
