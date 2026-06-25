@@ -2,8 +2,6 @@ import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { Todo, UpdateTodo } from "@/types";
 import { createTodos, deleteTodos, updateTodos } from "@/apis/apis";
 
-const BASE_URL = "http://localhost:4000/todos";
-
 export const useCreateTodo = () => {
   const queryClient = useQueryClient();
   return useMutation<Todo, Error, Todo>({
